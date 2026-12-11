@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Gta5OnlineOverlay": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "2gy5-ed5b"
+}
+# 449s8t
